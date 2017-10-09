@@ -1,5 +1,4 @@
-## Research
-İt seems that thats not so possible to send a message to user that we choose directly over whatsapp. Whatapp allow to send message to user with http request but allows user have to do one last thing.
+İt seems that, it is not so possible to send a message to user that we choose directly over whatsapp. Whatapp allow to send message to user with http request but allows user have to do one last thing.
 
 in this page : https://faq.whatsapp.com/en/android/28000012
 
