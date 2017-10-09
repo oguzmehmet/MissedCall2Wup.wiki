@@ -2,7 +2,7 @@
 
 in this page : https://faq.whatsapp.com/en/android/28000012
 
-whatsapp says that; there is two way to send a message
+> whatsapp says that; there is two way to send a message
  
 1. With http method : https://faq.whatsapp.com/en/android/26000030/?category=5245251
 
@@ -27,6 +27,11 @@ whatsapp says that; there is two way to send a message
     
     
     
-Also there is some open source projects claim to send whatsapp messages automaticly.
-  
-  1.  
+> Also there is some open source projects claim to send whatsapp messages automaticly.
+
+1. [ChatAPI](https://github.com/mgp25/Chat-API)
+
+> Stackoverflow links 
+
+* [Sending message through WhatsApp](https://stackoverflow.com/questions/15462874/sending-message-through-whatsapp)
+
