@@ -29,7 +29,7 @@ in this page : https://faq.whatsapp.com/en/android/28000012
     
 > Also there is some open source projects claim to send whatsapp messages automaticly.
 
-1. [ChatAPI](https://github.com/mgp25/Chat-API)
+* [ChatAPI](https://github.com/mgp25/Chat-API)
 
 > Stackoverflow links 
 
