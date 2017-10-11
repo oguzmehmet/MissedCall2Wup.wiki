@@ -1,5 +1,8 @@
 Wellcome to the MissedCall2Wup wiki!
 
-is it possible to send an text over whatsup automatically : [Research](Research)
+Is it possible to send an text over whatsup automatically : [Research](Research)
 
-requirements document of project : [Requirements](Requirements)
+Requirements document of project : [Requirements](Requirements)
+
+Step by step phases : [Phases](Phases)
+
