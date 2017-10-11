@@ -6,7 +6,7 @@
 1. Flow Charts
 1. Sequence Diagrams
 1. Rewrite Requirements
-1. Class Diagram from Reguirements
+1. Class Diagram from Requirements
 1. DB Design
 1. Design Pattern
 1. Write Code
