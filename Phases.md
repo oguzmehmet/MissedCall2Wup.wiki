@@ -1,6 +1,6 @@
 
 1. [Research](research)
-2. [Requirments](requirments)
+2. [Requirements](requirements)
 3. Use Case
 4. Design UI
 5. Class Diagram
