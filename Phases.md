@@ -3,7 +3,7 @@
 1. [Requirements](requirements)
 1. Mockups
 1. Use Case
-1. Flow Charts
+1. Activity Diagram
 1. Sequence Diagrams
 1. Rewrite Requirements
 1. Class Diagram from Requirements
