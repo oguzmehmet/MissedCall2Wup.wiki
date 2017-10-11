@@ -1,11 +1,16 @@
 
 1. [Research](research)
-2. [Requirements](requirements)
-3. Use Case
-4. Design UI
-5. Class Diagram
-6. Write Code
-7. Build Variants
-8. Test Code
-9. Test Coverage
-10. Publish Code
+1. [Requirements](requirements)
+1. Mockups
+1. Use Case
+1. Flow Charts
+1. Sequence Diagrams
+1. Rewrite Requirements
+1. Class Diagram from Reguirements
+1. DB Design
+1. Design Pattern
+1. Write Code
+1. Build Variants
+1. Test Code
+1. Test Coverage
+1. Publish Code
