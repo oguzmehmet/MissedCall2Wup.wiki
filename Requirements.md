@@ -1,5 +1,3 @@
-## requirments
-
 1. User could add alert.
    1. User could add whatsapp alert
       1. User could chose one or more contact to send whats up messages.
@@ -14,7 +12,7 @@
 1. User could sign up
    1. User should have unique username/e-mail
    1. User should have password
-      1.Password should be at least 8 charters.
+      1. Password should be at least 8 charters.
    1. User information should be stored at local db.
    1. User could change his  password.
 1. User log on and log out.
