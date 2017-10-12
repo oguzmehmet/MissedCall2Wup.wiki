@@ -1,5 +1,6 @@
 
 1. [Research](research)
+1. Write simple generic code only to prove research
 1. [Requirements](requirements)
 1. Mockups
 1. Use Case
