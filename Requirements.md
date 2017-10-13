@@ -8,7 +8,7 @@
       1. User could chose one or more contact to send e-mail.
    1. ALert registrations of user should be stored in local db.
       1. User could reset all his alert registrattions
-1. User could delete an alert.
+1. User could disable an alert.
 1. User could sign up
    1. User should have unique username/e-mail
    1. User should have password
