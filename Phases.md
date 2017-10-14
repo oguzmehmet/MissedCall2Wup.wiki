@@ -8,7 +8,7 @@
 1. Sequence Diagrams
 1. Rewrite Requirements
 1. Class Diagram from Requirements
-1. DB Design
+1. DB Design (Entity Relationship Diagram)
 1. Design Pattern
 1. Write Code
 1. Build Variants
