@@ -9,7 +9,7 @@
 1. Rewrite Requirements
 1. Class Diagram from Requirements
 1. DB Design (Entity Relationship Diagram)
-1. Architectural Design Paterns
+1. Architectural Design Patterns
 1. Object Oriented Design Pattern
 1. Write Code
 1. Build Variants
