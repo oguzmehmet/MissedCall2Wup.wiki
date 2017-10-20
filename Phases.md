@@ -13,6 +13,7 @@
 1. Object Oriented Design Pattern
 1. Write Code
    1. Write UI Code
+   1. Write Backend Code
 1. Build Variants
 1. Test Code
 1. Test Coverage
